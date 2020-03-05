@@ -1,1 +1,1 @@
-a
+https://itnext.io/life-after-redux-21f33b7f189e
