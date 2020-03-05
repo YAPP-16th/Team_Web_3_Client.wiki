@@ -1,1 +1,1 @@
-[Typescript 인프런](http://bitly.kr/2MCF00Ia)
+[Typescript Inflearn](http://bitly.kr/2MCF00Ia)
