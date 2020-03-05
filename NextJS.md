@@ -41,47 +41,29 @@ npm run dev
 
 ### pages/index.js 파일 생성
 
-`
+```tsx
 const Index = () => {
-`
-
-`
    return (
-`
-
-`
       <div>
          <p>Hello Next.js</p>
       </div>
-`
-
-`
 )}
-`
-
-`
 export default Index
-`
+```
 
 ## Next.js Link 라우팅
 
-`
+```tsx
 import Link from 'next/link'
-`
+```
 
 코드를 통해서 Link Tag 생성 가능 (pages/about.js 생성 후)
 
-`
+```tsx
 <Link href="/about">
-`
-
-`
    <a>About Page</>
-`
-
-`
 </Link>
-`
+```
 
 위와 같은 코드로 링크를 설정 한 후, Anchor, Button 태그 등으로 사용 가능!
 
@@ -89,54 +71,37 @@ import Link from 'next/link'
 
 ## 하위 컴포넌트 렌더링하기
 
-`
+```tsx
 import Header from './Header'
-`
-
-
-`
-const Layout = (props) => (
-`
-
-`
-<div>
-`
-
-`
-<Header/>
-`
-
-`
-{props.children}
-`
-
-`</div>`
-
-`
+   const Layout = (props) => (
+      <div>
+         <Header/>
+         {props.children}
+      </div>
+   )
 export default Layout
-`
+```
 
 위와 같은 코드에서 아래와 같이 가져올 수 있습니다.
 
-`import Layout from '../components/MyLayout.js`
-
-`export default () => (`
-
-`<Layout>`
-
-`<p>Hello Next.js</p>`
-
-`</Layout>`
-
-`)`
+```tsx
+import Layout from '../components/MyLayout.js
+   export default () => (
+      <Layout>
+         <p>Hello Next.js</p>
+      </Layout>
+   )
+```
 
 ** 만약 위에 props.children을 삭제하면, Layout 엘리먼트 하위에 있는 p태그 등을 렌더링 하지 못한다. **
 
 ## 쿼리 문자열
 
-`<Link href={'/post?title=${props.title}'}>`
-`<a>{props.title}</a>`
-`</Link>`
+```tsx
+<Link href={'/post?title=${props.title}'}>
+   <a>{props.title}</a>
+</Link>
+```
 
 props로 전달된, 타이틀을 가지고 쿼리 문자열로 URL이 작성 가능하다.
 
