@@ -199,7 +199,14 @@ export const hello = () => {
 
 ### 3. Story Addon
 > story source를 패널에서 볼수 있다.
-
+- 설치 방법
+1. 명령어 실행
+```js
+yarn add --dev @storybook/addon-storysource
+또는 npm install --save-dev @storybook/addon-storysource
+```
+2. .storybook폴더의 main.js의 addons에 ```'@storybook/addon-storysource'```추가한다.
+- 결과
 ![결과](https://i.imgur.com/PeEmW4Q.png)
 
 ---
